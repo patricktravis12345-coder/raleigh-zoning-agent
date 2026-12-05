@@ -9426,16 +9426,16 @@
   },
   "Z-23-2026": {
     "case_number": "Z-23-2026",
-    "status": "In Process",
+    "status": "Approved",
     "case_type": "Z",
     "existing_zoning": "R-10 & RX-3-UL-CU w/ SRPOD",
     "requested_zoning": "RX-5-UL-CU w/ SRPOD",
-    "date_received": null,
+    "date_received": "2026-12-01T12:00:00+00:00",
     "address": "717 & 721 Chappell Dr",
     "lat": 35.769898810697626,
     "lng": -78.682805371124,
     "first_seen": "2026-06-30T18:58:56.329584+00:00",
-    "last_updated": "2026-06-30T18:58:56.329585+00:00"
+    "last_updated": "2026-12-05T14:00:04.401423+00:00"
   },
   "Z-24-2026": {
     "case_number": "Z-24-2026",
@@ -9517,16 +9517,16 @@
   },
   "Z-32-2026": {
     "case_number": "Z-32-2026",
-    "status": "In Process",
+    "status": "Approved",
     "case_type": "Z",
     "existing_zoning": "R-1 w/ SWPOD",
     "requested_zoning": "R-6-CU w/ SWPOD",
-    "date_received": null,
+    "date_received": "2026-12-01T12:00:00+00:00",
     "address": "2512 Prince Dr",
     "lat": 35.74791268676082,
     "lng": -78.73537973254118,
     "first_seen": "2026-09-03T13:00:06.052876+00:00",
-    "last_updated": "2026-09-03T13:00:06.052877+00:00"
+    "last_updated": "2026-12-05T14:00:04.401425+00:00"
   },
   "Z-26-2026": {
     "case_number": "Z-26-2026",
