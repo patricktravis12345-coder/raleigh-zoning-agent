@@ -9644,5 +9644,31 @@
     "lng": -78.62220487637212,
     "first_seen": "2026-11-24T14:00:04.092763+00:00",
     "last_updated": "2026-11-24T14:00:04.092765+00:00"
+  },
+  "Z-42-2026": {
+    "case_number": "Z-42-2026",
+    "status": "In Process",
+    "case_type": "Z",
+    "existing_zoning": "R-6",
+    "requested_zoning": "R-10-CU",
+    "date_received": null,
+    "address": "Dowling Rd & Hunnicutt Dr Assemblage",
+    "lat": 35.761875749338046,
+    "lng": -78.56947855538647,
+    "first_seen": "2026-12-22T14:00:28.580071+00:00",
+    "last_updated": "2026-12-22T14:00:28.580072+00:00"
+  },
+  "Z-43-2026": {
+    "case_number": "Z-43-2026",
+    "status": "In Process",
+    "case_type": "Z",
+    "existing_zoning": "OX-3, OX-3-GR, R-4",
+    "requested_zoning": "OX-12-CU",
+    "date_received": null,
+    "address": "Barrett Dr Assemblage",
+    "lat": 35.829115656114205,
+    "lng": -78.63232929298432,
+    "first_seen": "2026-12-22T14:00:28.580074+00:00",
+    "last_updated": "2026-12-22T14:00:28.580075+00:00"
   }
 }
